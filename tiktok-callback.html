@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Toon Pilot TikTok sign-in</title>
+<style>body{font-family:system-ui,sans-serif;max-width:680px;margin:40px auto;padding:0 16px;line-height:1.6;color:#222;background:#fff}</style></head>
+<body>
+<h1>Toon Pilot</h1>
+<p id="m">Finishing TikTok sign-in on your computer…</p>
+<script>
+// TikTok requires an https redirect address. This page only forwards the sign-in answer
+// to the Toon Pilot program running on the owner's own computer (127.0.0.1). Nothing is stored here.
+var q = location.search;
+if (q && /[?&](code|error)=/.test(q)) { location.replace("http://127.0.0.1:8766/" + q); }
+else { document.getElementById("m").textContent = "Nothing to do here."; }
+</script>
+</body></html>
